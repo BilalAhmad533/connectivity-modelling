@@ -1,0 +1,16 @@
+# ArcGIS Pro temporary and cache folders
+.backups/
+GpMessages/
+ImportLog/
+Index/
+scratch.gdb/
+*.lock
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

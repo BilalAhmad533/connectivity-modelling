@@ -1,5 +1,0 @@
-﻿<?xml version="1.0" encoding="utf-8"?><messages><msg code="0" type="2">Start Time: Sunday, 17 May 2026 7:47:11 pm</msg><msg code="0" type="0">Distanc_from_star1  + Distanc_from_end1</msg><msg code="539" type="100">ERROR 000539: ﻿Traceback (most recent call last):
-﻿  File "&lt;expression&gt;", line 1, in &lt;module&gt;
-﻿  File "&lt;string&gt;", line 5, in rcexec_DC684390_0C54_4F14_9EBF_B34DF3F2E1B1
-﻿NameError: name 'Distanc_from_star1' is not defined
-</msg><msg code="-2147467259" type="100">Failed to execute (RasterCalculator).</msg><msg code="0" type="3">Failed at Sunday, 17 May 2026 7:47:11 pm (Elapsed Time: 0.23 seconds)</msg></messages>
